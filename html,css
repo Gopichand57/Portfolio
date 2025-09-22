@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gopichand Moluguri - DevOps & Cloud Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* Reset & Typography */
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    body { font-family: 'Roboto', sans-serif; line-height: 1.6; color: #333; background-color: #f9f9f9; transition: background 0.3s, color 0.3s; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Dark Mode */
+    body.dark { background-color: #121212; color: #e0e0e0; }
+    body.dark header, body.dark footer { background-color: #1c1c1c; color: #e0e0e0; }
+    body.dark .skill, body.dark .service, body.dark .project { background-color: #1c1c1c; box-shadow: 0 4px 6px rgba(255,255,255,0.1); }
+    body.dark .btn { background-color: #ff9800; }
+
+    /* Header */
+    header { background-color: #1e3a8a; color: white; padding: 60px 20px; text-align: center; transition: background 0.3s; }
+    header h1 { font-size: 2.5em; margin-bottom: 10px; }
+    header p { font-size: 1.2em; margin-bottom: 20px; }
+    .btn { display: inline-block; padding: 10px 20px; background-color: #f97316; color: white; border-radius: 5px; transition: 0.3s; cursor: pointer; }
+    .btn:hover { background-color: #ea580c; }
+
+    /* Dark mode toggle */
+    .dark-toggle { position: fixed; top: 20px; right: 20px; padding: 10px 15px; background-color: #f97316; color: white; border-radius: 5px; cursor: pointer; z-index: 1000; transition: 0.3s; }
+    .dark-toggle:hover { background-color: #ea580c; }
+
+    /* Sections */
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    h2 { font-size: 2em; color: #1e3a8a; margin-bottom: 20px; text-align: center; }
+
+    /* About */
+    .about p { max-width: 800px; margin: 0 auto 20px; text-align: center; }
+
+    /* Skills */
+    .skills-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .skill { background-color: white; padding: 20px; border-radius: 10px; flex: 1 1 200px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: transform 0.3s; }
+    .skill:hover { transform: translateY(-5px); }
+    .skill h3 { margin-bottom: 10px; color: #1e3a8a; }
+
+    /* Services */
+    .services-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .service { background-color: white; padding: 20px; border-radius: 10px; flex: 1 1 250px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: transform 0.3s; }
+    .service:hover { transform: translateY(-5px); }
+    .service h3 { margin-bottom: 10px; color: #1e3a8a; }
+
+    /* Portfolio */
+    .projects-container { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .project { background-color: white; padding: 20px; border-radius: 10px; flex: 1 1 300px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: transform 0.3s; }
+    .project:hover { transform: translateY(-5px); }
+    .project h3 { margin-bottom: 10px; color: #1e3a8a; }
+    .project p { font-size: 0.95em; }
+
+    /* Contact */
+    .contact-info { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-bottom: 20px; }
+    .contact-info a { color: #1e3a8a; font-weight: bold; }
+
+    /* Footer */
+    footer { background-color: #1e3a8a; color: white; text-align: center; padding: 20px; transition: background 0.3s; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .skills-container, .services-container, .projects-container { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Dark Mode Toggle -->
+  <div class="dark-toggle" onclick="toggleDarkMode()">Toggle Dark Mode</div>
+
+  <!-- Header / Hero -->
+  <header>
+    <h1>Gopichand Moluguri</h1>
+    <p>DevOps & Cloud Engineer | Python & Infrastructure Automation</p>
+    <a href="#portfolio" class="btn">View Portfolio</a>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>B.Tech graduate passionate about DevOps, Cloud, and Software Development. Hands-on experience with AWS, Jenkins, Docker, Kubernetes, Terraform, and Python. Completed real-world projects and an internship in DevOps, focusing on CI/CD, infrastructure automation, and cloud deployments.</p>
+    <p><strong>Education:</strong> B.Tech in Electrical and Electronics Engineering, Sree Dattha Institute of Engineering and Science (2023)</p>
+    <p><strong>Experience:</strong> DevOps Intern at Elevate Labs (April 2025), Retail Associate at Amazon (May 2024 – Present)</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills & Expertise</h2>
+    <div class="skills-container">
+      <div class="skill"><h3>Python & Shell Scripting</h3></div>
+      <div class="skill"><h3>AWS, Jenkins, Docker, Kubernetes</h3></div>
+      <div class="skill"><h3>Terraform & Ansible</h3></div>
+      <div class="skill"><h3>CI/CD & Automation</h3></div>
+      <div class="skill"><h3>Linux & MySQL</h3></div>
+      <div class="skill"><h3>Git & GitHub</h3></div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Services</h2>
+    <div class="services-container">
+      <div class="service"><h3>DevOps Solutions</h3><p>CI/CD pipelines, Docker/Kubernetes automation, cloud infrastructure management.</p></div>
+      <div class="service"><h3>Cloud & Infrastructure Automation</h3><p>Provision scalable AWS environments, monitoring, logging, infrastructure as code.</p></div>
+      <div class="service"><h3>Python Development</h3><p>Backend solutions, REST APIs, automation scripts, and code optimization.</p></div>
+      <div class="service"><h3>Web & Application Deployment</h3><p>Containerize and deploy web apps using Docker and cloud services securely and efficiently.</p></div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="projects-container">
+      <div class="project">
+        <h3>Open-Source Incident Management System</h3>
+        <p>Built a web-based system with REST APIs, email notifications, SQLite database, Bootstrap UI, and Docker deployment for real-time issue tracking.</p>
+      </div>
+      <div class="project">
+        <h3>CI/CD Pipeline Automation with Jenkins & Docker</h3>
+        <p>Designed end-to-end CI/CD pipeline for a Flask app with GitHub integration, automated testing, and containerized deployment.</p>
+      </div>
+      <div class="project">
+        <h3>Kubernetes Microservices Deployment on AWS EC2 with RDS</h3>
+        <p>Deployed containerized microservices on k3s, integrated RDS, configured load balancing, scaling, and automated deployment practices.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-info">
+      <p>Email: <a href="mailto:chandumoluguri57@gmail.com">chandumoluguri57@gmail.com</a></p>
+      <p>Phone: <a href="tel:+916305315085">+91 6305315085</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/gopichand-moluguri-39a91725b/" target="_blank">View Profile</a></p>
+      <p>GitHub: <a href="https://github.com/gopichandmoluguri" target="_blank">View Projects</a></p>
+    </div>
+    <a href="mailto:chandumoluguri57@gmail.com" class="btn">Send a Message</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Gopichand Moluguri. All rights reserved.
+  </footer>
+
+  <!-- Dark Mode Script -->
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark');
+    }
+  </script>
+
+</body>
+</html>
